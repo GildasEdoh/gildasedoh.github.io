@@ -1,0 +1,14 @@
+{
+  "titre": "Titre du jeu",
+  "sousTitre": "",
+  "statut": "",
+  "resume": "Deux phrases qui donnent envie de jouer.",
+  "note": "Gratuit, sans installation.",
+  "image": "images/couverture.webp",
+  "clavierRequis": true,
+  "histoire": [],
+  "infos": [["Genre", ""], ["Langue", "Français"]],
+  "captures": [],
+  "touches": [["Sauter", "Espace", "Bouton du bas"]],
+  "noteTouches": ""
+}

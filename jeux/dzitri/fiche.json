@@ -1,0 +1,39 @@
+{
+  "titre": "Dzitri",
+  "sousTitre": "Le chemin vers Alomé",
+  "statut": "Prologue et sept premiers niveaux jouables",
+  "resume": "Dans une cité où il est interdit de chanter, un jeune chasseur perce le mur qui l'enferme et suit les perles laissées par son père. Cours, saute, tire à l'arc et guide les tiens vers un refuge.",
+  "note": "Gratuit, sans installation. Se joue au clavier ou à la manette, sur ordinateur.",
+  "image": "images/couverture.webp",
+  "clavierRequis": true,
+  "histoire": [
+    "Il y avait une cité où l'on chantait en pilant le grain. Pour se protéger des bêtes, tout le monde a apporté sa brique, et un mur est monté. L'homme qui gardait la porte a fini par garder la clé : il a interdit de sortir, puis de jouer du tambour, puis de chanter.",
+    "Dzitri avait dix ans quand son père est passé de l'autre côté. « Compte dix lunes », lui a-t-il dit. Dix ans plus tard, Dzitri est devenu chasseur, et une nuit, le mur cède enfin."
+  ],
+  "infos": [
+    ["Genre", "Plateforme et aventure en 2D"],
+    ["Disponible", "Prologue et niveaux 1 à 7, sur quinze prévus"],
+    ["Langue", "Français"],
+    ["Sauvegarde", "Automatique, dans le navigateur"],
+    ["Création", "Gildas Edoh, avec Godot 4"],
+    ["Inspiration", "Une fiction inspirée de récits transmis oralement au Togo"]
+  ],
+  "captures": [
+    { "image": "images/prologue.webp", "legende": "La cité du silence", "description": "Dzitri enfant et son père en haut du mur, sous la lune." },
+    { "image": "images/foret.webp", "legende": "La forêt des murmures", "description": "Dzitri, Abla et leurs compagnons entre de grands arbres verts." },
+    { "image": "images/riviere.webp", "legende": "La rivière sans pont", "description": "Dzitri saute vers des rondins qui flottent sur la rivière." },
+    { "image": "images/grottes.webp", "legende": "Les grottes qui chantent", "description": "Le groupe éclairé par une braise dans une grotte obscure." },
+    { "image": "images/village-du-fer.webp", "legende": "Le village du fer", "description": "Dzitri près d'un feu, devant des hauts fourneaux au coucher du soleil." },
+    { "image": "images/cite-oubliee.webp", "legende": "La cité oubliée", "description": "Dzitri court entre les ruines violettes d'une ville abandonnée." }
+  ],
+  "touches": [
+    ["Courir", "Flèches, ou Q et D", "Stick gauche"],
+    ["Sauter", "Espace", "Bouton du bas"],
+    ["Tirer", "X, J ou clic gauche", "Bouton de gauche"],
+    ["Viser en haut", "Flèche haut", "Stick vers le haut"],
+    ["Marcher sans bruit", "Maj", "Gâchette haute gauche"],
+    ["Passer un texte", "Entrée ou clic gauche", "Bouton du haut"],
+    ["Pause", "P ou Échap", "Start"]
+  ],
+  "noteTouches": "Dans certains navigateurs, Échap quitte aussi le plein écran. La touche P met le jeu en pause sans en sortir. Les touches se changent dans les réglages du jeu."
+}
