@@ -24,6 +24,7 @@ Puis ouvre http://localhost:8000.
 
 ## Où changer quoi
 - Accueil et présentation : `index.html`
+- Photo : `site/gildas-edoh.webp` (640 x 800)
 - Couleurs et mise en page : `site/site.css`
 - Lancement du jeu et plein écran : `site/commun.js`
 
