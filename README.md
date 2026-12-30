@@ -2,7 +2,7 @@
 
 Site public : https://gildasedoh.github.io
 
-Site statique, sans installation ni étape de construction : ce qui est sur la branche `main` est ce qui est en ligne.
+Site statique, sans installation ni étape de construction : ce qui est sur la branche choisie dans Settings > Pages est en ligne, une à deux minutes après chaque envoi. C'est aujourd'hui `claude/project-thread-din8z1`, la branche par défaut.
 
 ## Ajouter un jeu
 1. Copie le dossier `jeux/modele` et renomme-le, par exemple `jeux/mon-jeu` (minuscules, sans espace ni accent).
